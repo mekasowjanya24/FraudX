@@ -1,0 +1,23 @@
+# Raw datasets (too large for git; place creditcard.csv manually)
+data/*
+!data/.gitkeep
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# Large model weights (> 50 MB) if added in the future
+# Note: current models/*.joblib artifacts are ~0.55 MB and are safe to commit.
+*.pt
+*.pth
+*.onnx
+*.h5
+*.safetensors
+*.bin
