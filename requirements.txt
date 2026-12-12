@@ -5,6 +5,7 @@ xgboost==3.4.1
 imbalanced-learn==0.14.2
 shap==0.52.0
 matplotlib==3.11.2
+plotly==7.2.0
 seaborn==0.13.2
 river==0.27.0
 fastapi==0.140.13

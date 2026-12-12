@@ -1,6 +1,7 @@
 # Raw datasets (too large for git; place creditcard.csv manually)
 data/*
 !data/.gitkeep
+!data/sample_test.csv
 
 # Python caches and environments
 __pycache__/
